@@ -1,0 +1,51 @@
+incident_id,timestamp,location,latitude,longitude,incident_type,severity,vehicles_involved,injuries,fatalities,emergency_response_time_min,clearance_time_min,road_closure,lanes_blocked,weather_conditions,road_conditions,traffic_density,estimated_delay_min,police_dispatched,ambulance_dispatched,fire_service_dispatched,status
+INC_0048,2025-11-09 03:12:35.459038,Junction_13,40.70848,-74.030396,Breakdown,Minor,1,0,0,32.48,17.02,False,0,Clear,Slippery,Heavy,8.72,False,False,False,Under Investigation
+INC_0018,2025-11-09 03:12:35.457878,Junction_50,40.679871,-74.047646,Road Work,Minor,1,0,0,34.71,15.25,False,0,Clear,Dry,Moderate,26.94,False,False,False,Cleared
+INC_0014,2025-11-08 22:12:35.457757,Junction_40,40.718436,-73.965372,Road Hazard,Minor,1,0,0,21.52,25.37,False,0,Clear,Dry,Light,20.69,False,False,False,Cleared
+INC_0042,2025-11-08 17:12:35.458865,Junction_50,40.734041,-74.027605,Severe Weather,Severe,3,0,0,10.04,93.89,True,3,Rain,Slippery,Moderate,63.42,True,False,False,Under Investigation
+INC_0039,2025-11-08 17:12:35.458781,Junction_24,40.674602,-74.016981,Collision,Moderate,4,0,0,11.07,57.51,False,0,Fog,Dry,Moderate,113.3,True,False,False,Active
+INC_0007,2025-11-08 17:12:35.457527,Junction_21,40.720566,-73.995861,Road Hazard,Moderate,0,0,0,21.24,46.69,False,0,Rain,Wet,Light,85.88,True,False,False,Cleared
+INC_0050,2025-11-08 12:12:35.459094,Junction_25,40.66844,-74.00183,Collision,Minor,4,1,0,37.53,14.58,False,0,Clear,Dry,Light,21.51,False,True,False,Active
+INC_0028,2025-11-08 11:12:35.458152,Junction_13,40.711263,-73.976795,Severe Weather,Severe,0,0,0,12.35,63.84,True,3,Clear,Dry,Light,115.26,True,False,False,Under Investigation
+INC_0005,2025-11-08 08:12:35.457474,Junction_18,40.670734,-74.039907,Road Hazard,Minor,2,0,0,27.43,16.7,False,0,Rain,Dry,Light,30.93,False,False,False,Active
+INC_0012,2025-11-08 07:12:35.457689,Junction_49,40.745087,-74.022209,Collision,Moderate,2,1,0,14.03,26.07,False,0,Snow,Dry,Heavy,47.94,True,True,False,Active
+INC_0035,2025-11-07 19:12:35.458653,Junction_2,40.683429,-74.029616,Collision,Severe,3,6,0,13.34,90.48,True,1,Cloudy,Wet,Moderate,97.67,True,True,False,Cleared
+INC_0006,2025-11-07 12:12:35.457497,Junction_38,40.713801,-74.020328,Collision,Moderate,4,1,0,22.07,33.84,False,0,Snow,Dry,Light,64.62,True,True,False,Cleared
+INC_0033,2025-11-07 05:12:35.458582,Junction_7,40.761969,-73.986071,Collision,Moderate,2,0,0,23.02,31.71,False,0,Snow,Dry,Moderate,40.5,True,False,False,Under Investigation
+INC_0027,2025-11-07 03:12:35.458127,Junction_41,40.762779,-74.032827,Breakdown,Minor,1,0,0,20.78,10.92,False,0,Clear,Dry,Light,6.17,False,False,False,Under Investigation
+INC_0019,2025-11-07 02:12:35.457907,Junction_5,40.667291,-74.047393,Road Work,Moderate,1,0,0,10.12,30.79,False,0,Rain,Dry,Light,44.2,True,False,False,Active
+INC_0049,2025-11-07 01:12:35.459064,Junction_49,40.683953,-73.97152,Collision,Moderate,3,0,0,21.67,27.76,False,0,Clear,Wet,Light,34.79,True,False,False,Cleared
+INC_0013,2025-11-06 23:12:35.457720,Junction_27,40.719377,-73.98091,Collision,Minor,4,1,0,29.68,26.22,False,0,Cloudy,Dry,Heavy,37.41,False,True,False,Under Investigation
+INC_0046,2025-11-06 13:12:35.458985,Junction_28,40.738971,-73.983635,Road Hazard,Minor,1,0,0,31.34,12.09,False,0,Clear,Dry,Light,17.59,False,False,False,Cleared
+INC_0036,2025-11-06 12:12:35.458685,Junction_1,40.664203,-73.997692,Road Hazard,Moderate,0,0,0,13.28,53.94,False,0,Rain,Wet,Light,100.97,True,False,False,Under Investigation
+INC_0032,2025-11-06 05:12:35.458519,Junction_10,40.670094,-73.997725,Road Hazard,Minor,1,0,0,39.2,22.4,False,0,Fog,Dry,Light,19.12,False,False,False,Under Investigation
+INC_0001,2025-11-06 00:12:35.457299,Junction_45,40.720943,-74.00731,Breakdown,Minor,1,0,0,36.03,15.55,False,0,Cloudy,Dry,Light,12.11,False,False,False,Active
+INC_0026,2025-11-05 19:12:35.458097,Junction_39,40.752415,-73.989236,Collision,Moderate,3,1,0,17.29,33.11,False,0,Rain,Icy,Light,31.72,True,True,False,Under Investigation
+INC_0023,2025-11-05 13:12:35.458014,Junction_38,40.742963,-73.964292,Road Work,Moderate,0,0,0,23.64,28.25,False,0,Snow,Icy,Moderate,37.89,True,False,False,Under Investigation
+INC_0043,2025-11-05 11:12:35.458894,Junction_16,40.723285,-73.971626,Collision,Minor,2,0,0,20.03,26.05,False,0,Clear,Dry,Moderate,40.35,False,False,False,Active
+INC_0003,2025-11-05 05:12:35.457420,Junction_12,40.681686,-74.026343,Severe Weather,Severe,3,0,0,11.99,48.6,True,2,Rain,Dry,Heavy,58.7,True,False,False,Cleared
+INC_0029,2025-11-05 04:12:35.458180,Junction_31,40.689512,-74.049152,Collision,Moderate,3,0,0,16.29,58.13,False,0,Cloudy,Dry,Light,30.12,True,False,False,Cleared
+INC_0020,2025-11-05 01:12:35.457934,Junction_10,40.735563,-73.965421,Road Hazard,Moderate,2,0,0,16.95,24.17,False,0,Rain,Slippery,Moderate,21.67,True,False,False,Active
+INC_0040,2025-11-04 20:12:35.458811,Junction_47,40.733655,-74.049101,Breakdown,Minor,1,0,0,18.09,26.06,False,0,Clear,Icy,Moderate,14.75,False,False,False,Active
+INC_0030,2025-11-04 20:12:35.458210,Junction_4,40.669006,-74.042219,Collision,Moderate,3,1,0,20.8,41.03,False,0,Clear,Dry,Light,37.55,True,True,False,Cleared
+INC_0044,2025-11-04 12:12:35.458925,Junction_17,40.680769,-74.055915,Collision,Moderate,2,1,0,24.05,53.81,False,0,Rain,Dry,Heavy,27.74,True,True,False,Under Investigation
+INC_0024,2025-11-04 08:12:35.458041,Junction_15,40.747885,-74.053062,Collision,Minor,2,1,0,15.79,10.37,False,0,Rain,Dry,Light,9.1,False,True,False,Active
+INC_0010,2025-11-04 08:12:35.457624,Junction_10,40.664161,-73.985354,Collision,Moderate,3,1,0,20.37,50.72,False,0,Fog,Dry,Heavy,52.69,True,True,False,Cleared
+INC_0017,2025-11-04 03:12:35.457847,Junction_14,40.694722,-74.027341,Severe Weather,Moderate,2,0,0,12.86,34.45,False,0,Fog,Icy,Light,66.91,True,False,False,Under Investigation
+INC_0047,2025-11-04 02:12:35.459012,Junction_48,40.736071,-74.049169,Road Work,Moderate,1,0,0,11.11,49.73,False,0,Cloudy,Wet,Moderate,95.96,True,False,False,Active
+INC_0034,2025-11-04 02:12:35.458619,Junction_13,40.705496,-73.975219,Collision,Severe,4,2,0,11.25,52.16,True,3,Rain,Wet,Light,36.3,True,True,False,Under Investigation
+INC_0031,2025-11-03 22:12:35.458239,Junction_1,40.713281,-74.040106,Road Hazard,Minor,1,0,0,38.43,11.82,False,0,Clear,Dry,Moderate,21.52,False,False,False,Active
+INC_0008,2025-11-03 22:12:35.457561,Junction_37,40.754414,-74.010561,Road Work,Moderate,1,0,0,11.29,31.87,False,0,Clear,Wet,Heavy,31.49,True,False,False,Active
+INC_0022,2025-11-03 18:12:35.457988,Junction_2,40.70032,-73.968956,Breakdown,Minor,1,0,0,22.48,21.0,False,0,Clear,Wet,Light,38.75,False,False,False,Cleared
+INC_0016,2025-11-03 17:12:35.457821,Junction_15,40.719413,-73.976772,Breakdown,Moderate,1,0,0,18.25,55.57,False,0,Snow,Wet,Moderate,66.42,True,False,False,Under Investigation
+INC_0004,2025-11-03 16:12:35.457451,Junction_50,40.74041,-74.048839,Breakdown,Minor,1,0,0,18.95,29.32,False,0,Clear,Dry,Heavy,44.1,False,False,False,Active
+INC_0015,2025-11-03 14:12:35.457793,Junction_48,40.73761,-73.995459,Breakdown,Moderate,1,0,0,20.18,42.19,False,0,Rain,Icy,Light,37.9,True,False,False,Under Investigation
+INC_0021,2025-11-03 12:12:35.457961,Junction_14,40.742088,-74.003838,Road Hazard,Minor,0,0,0,37.04,20.61,False,0,Rain,Dry,Moderate,28.11,False,False,False,Active
+INC_0011,2025-11-03 08:12:35.457657,Junction_45,40.717543,-74.052007,Collision,Severe,4,6,0,11.76,66.05,True,1,Clear,Dry,Heavy,117.42,True,True,False,Under Investigation
+INC_0041,2025-11-03 06:12:35.458838,Junction_24,40.71659,-73.971563,Breakdown,Moderate,1,0,0,14.66,30.01,False,0,Clear,Icy,Light,23.72,True,False,False,Cleared
+INC_0002,2025-11-03 06:12:35.457380,Junction_50,40.735649,-73.983309,Animal on Road,Minor,0,0,0,37.39,12.86,False,0,Snow,Icy,Moderate,15.0,False,False,False,Active
+INC_0009,2025-11-03 03:12:35.457588,Junction_4,40.709133,-73.958198,Collision,Severe,2,0,0,9.79,108.93,True,3,Clear,Slippery,Heavy,91.89,True,False,False,Under Investigation
+INC_0037,2025-11-03 00:12:35.458713,Junction_4,40.69178,-73.961264,Road Hazard,Minor,2,0,0,30.23,23.5,False,0,Cloudy,Wet,Moderate,42.58,False,False,False,Under Investigation
+INC_0045,2025-11-02 16:12:35.458956,Junction_16,40.741894,-74.055983,Collision,Minor,4,0,0,30.7,23.62,False,0,Rain,Wet,Moderate,41.05,False,False,False,Cleared
+INC_0038,2025-11-02 06:12:35.458747,Junction_17,40.753854,-74.033601,Collision,Minor,4,0,0,26.69,25.29,False,0,Clear,Wet,Heavy,27.9,False,False,False,Under Investigation
+INC_0025,2025-11-02 05:12:35.458070,Junction_37,40.712033,-74.048911,Road Hazard,Moderate,2,0,0,11.34,31.97,False,0,Clear,Dry,Heavy,45.68,True,False,False,Active
